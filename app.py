@@ -4,7 +4,7 @@ def calculator(a, b, c, operation):
     elif operation == 2:
         return (a - b) - c
     elif operation == 3:
-        return a * b
+        return a * b * c 
     else:
         return "Invalid choice"
 
