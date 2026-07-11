@@ -1,17 +1,19 @@
 def calculator(a, b, operation):
-    if operation == "add":
+    if operation == 1:
         return a + b
-    elif operation == "subtract":
-        return a - b
     else:
-        return "Invalid operation"
+        return "Invalid choice"
 
-if __name__ == "__main__":
-    input_string = input()
-    operator = input()
+print("Calculator")
+print("1. Add")
+print("2. Subtract")
+print("3. Multiply")
+print("4. Divide")
 
-    a, b = [int(i) for i in input_string.split(",")]
-    print(a, b, operator)
+choice = int(input("Choose an operation (1-4): "))
 
-    result = calculator(a, b, operator)
-    print(result)
+a = float(input("Enter first number: "))
+b = float(input("Enter second number: "))
+
+result = calculator(a, b, choice)
+print("Result:", result)
