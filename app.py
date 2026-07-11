@@ -1,14 +1,16 @@
 def calculator(a, b, operation):
-    if operation == 'Add':
+    if operation == 1:
         return a + b
+    elif operation == 2:
+        return a - b 
     else:
         return "Invalid choice"
 
 print("Calculator")
-print("Add")
+print("1. Add")
+print("2. Subtract")
 
-choice = input("Choose an operation : ")
-
+choice = int(input("Choose an operation : "))
 a = float(input("Enter first number: "))
 b = float(input("Enter second number: "))
 
